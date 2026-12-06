@@ -8,6 +8,7 @@ Lightweight, zero-dependency Python & JavaScript utilities for activewear brands
 > - [Interactive 22-Stock Activewear & Swimwear Fabric Finder](https://www.gzmaoxing.com/en/tools/activewear-fabric-finder/)
 > - [Knit Fabric GSM Weight Chart (120–320 GSM)](https://www.gzmaoxing.com/en/tools/fabric-gsm-chart/)
 > - [Stock Color vs. Custom Dyeing MOQ & Lead Time Planner](https://www.gzmaoxing.com/en/tools/custom-dyeing-moq-planner/)
+> - [Fabric Roll Volume (CBM), Volumetric Weight & 20GP/40HQ Container Calculator](https://www.gzmaoxing.com/en/tools/fabric-roll-cbm-calculator/)
 
 ## Formulas Included
 
@@ -17,21 +18,27 @@ Lightweight, zero-dependency Python & JavaScript utilities for activewear brands
    $$\text{m/kg} = \frac{1000}{\text{GSM} \times \text{Width (m)}}$$
 3. **Bulk Garment Consumption (kg & Rolls)**:
    $$\text{Total kg} = \text{Pieces} \times \text{Meters/Piece} \times (1 + \text{Waste\%}) \times \frac{\text{GSM} \times \text{Width (m)}}{1000}$$
+4. **Fabric Roll Shipping Volume (CBM) & Volumetric Weight**:
+   - Freight-forwarder bounding box (LCL): $\text{CBM}_{\text{box}} = D(\text{m})^2 \times L(\text{m})$ (standard $25 \times 170\text{ cm}$ roll = `0.1063 CBM`)
+   - True cylindrical volume: $\text{CBM}_{\text{cyl}} = \pi \left(\frac{D}{2}\right)^2 L$ (standard $25 \times 170\text{ cm}$ roll = `0.0834 CBM`)
+   - Express / Air volumetric weight: $\frac{D \times D \times L}{5000}$ (`21.25 kg`) / $\frac{D \times D \times L}{6000}$ (`17.71 kg`)
 
 ## Quick Start (Python)
 
 ```bash
 python gsm_calc.py --gsm 220 --width 160 --garment leggings --qty 300 --waste 8
+python gsm_calc.py --roll-cbm --diameter 25 --length 170 --roll-kg 28 --rolls 10
 ```
 
 ## Quick Start (JavaScript / Node.js)
 
 ```js
-const { gsmToOz, metersPerKg, estimateBulkOrder } = require("./index");
+const { gsmToOz, metersPerKg, estimateBulkOrder, estimateRollShipping } = require("./index");
 
 console.log(gsmToOz(220));           // 6.49
 console.log(metersPerKg(220, 160));  // 2.84
 console.log(estimateBulkOrder({ garment: "leggings", qty: 300, gsm: 220, widthCm: 160, wastePct: 8 }));
+console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, rolls: 10 }));
 ```
 
 ## Technical Activewear Reference Guides

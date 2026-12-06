@@ -42,4 +42,35 @@ function estimateBulkOrder({ garment = "leggings", qty = 300, gsm = 220, widthCm
   };
 }
 
-module.exports = { GARMENT_BASE_METERS, gsmToOz, metersPerKg, estimateBulkOrder };
+function estimateRollShipping({ diameterCm = 25, lengthCm = 170, rollKg = 28, rolls = 10 } = {}) {
+  const dm = diameterCm / 100;
+  const lm = lengthCm / 100;
+  const boxCbm = dm * dm * lm;
+  const cylCbm = Math.PI * (dm / 2) * (dm / 2) * lm;
+  const stackCbm = cylCbm / 0.9069;
+  const courierVolKg = (diameterCm * diameterCm * lengthCm) / 5000;
+  const airVolKg = (diameterCm * diameterCm * lengthCm) / 6000;
+  const r20Lo = Math.max(1, Math.floor(28 / boxCbm));
+  const r20Hi = Math.max(r20Lo, Math.floor(28 / (stackCbm * 1.03)));
+  const r40Lo = Math.max(1, Math.floor(68 / boxCbm));
+  const r40Hi = Math.max(r40Lo, Math.floor(68 / (stackCbm * 1.03)));
+  return {
+    diameterCm,
+    lengthCm,
+    rollKg,
+    rolls,
+    forwarderBoxCbmPerRoll: Number(boxCbm.toFixed(4)),
+    cylinderNetCbmPerRoll: Number(cylCbm.toFixed(4)),
+    batchLclCbm: Number((boxCbm * rolls).toFixed(2)),
+    batchStaggeredCbm: Number((stackCbm * rolls).toFixed(2)),
+    batchGrossKg: Number((rollKg * rolls).toFixed(1)),
+    courierVolKgPerRoll: Number(courierVolKg.toFixed(2)),
+    airVolKgPerRoll: Number(airVolKg.toFixed(2)),
+    billableBasisCourier: rollKg >= courierVolKg ? "actual_weight" : "volumetric_weight",
+    billableBasisAir: rollKg >= airVolKg ? "actual_weight" : "volumetric_weight",
+    est20gpRolls: `${r20Lo}-${r20Hi}`,
+    est40hqRolls: `${r40Lo}-${r40Hi}`,
+  };
+}
+
+module.exports = { GARMENT_BASE_METERS, gsmToOz, metersPerKg, estimateBulkOrder, estimateRollShipping };
