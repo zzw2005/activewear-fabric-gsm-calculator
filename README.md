@@ -10,6 +10,7 @@ Lightweight, zero-dependency Python & JavaScript utilities for activewear brands
 > - [Stock Color vs. Custom Dyeing MOQ & Lead Time Planner](https://www.gzmaoxing.com/en/tools/custom-dyeing-moq-planner/)
 > - [Fabric Roll Volume (CBM), Volumetric Weight & 20GP/40HQ Container Calculator](https://www.gzmaoxing.com/en/tools/fabric-roll-cbm-calculator/)
 > - [4-Way Stretch % & Negative Ease Pattern Calculator](https://www.gzmaoxing.com/en/tools/stretch-percentage-negative-ease-calculator/)
+> - [Fabric Shrinkage % & Pattern Cutting Allowance Calculator](https://www.gzmaoxing.com/en/tools/fabric-shrinkage-calculator/)
 
 ## Formulas Included
 
