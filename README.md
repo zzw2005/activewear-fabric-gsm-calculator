@@ -9,6 +9,7 @@ Lightweight, zero-dependency Python & JavaScript utilities for activewear brands
 > - [Knit Fabric GSM Weight Chart (120–320 GSM)](https://www.gzmaoxing.com/en/tools/fabric-gsm-chart/)
 > - [Stock Color vs. Custom Dyeing MOQ & Lead Time Planner](https://www.gzmaoxing.com/en/tools/custom-dyeing-moq-planner/)
 > - [Fabric Roll Volume (CBM), Volumetric Weight & 20GP/40HQ Container Calculator](https://www.gzmaoxing.com/en/tools/fabric-roll-cbm-calculator/)
+> - [4-Way Stretch % & Negative Ease Pattern Calculator](https://www.gzmaoxing.com/en/tools/stretch-percentage-negative-ease-calculator/)
 
 ## Formulas Included
 
@@ -47,6 +48,8 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [220 GSM vs 250 GSM vs 280 GSM Leggings Fabric](https://www.gzmaoxing.com/en/guides/220-gsm-vs-250-gsm-leggings-fabric/)
 - [Double-Face Interlock vs Single Jersey Knit](https://www.gzmaoxing.com/en/guides/interlock-vs-jersey-knit-leggings/)
 - [Best Fabric for Squat-Proof Yoga Leggings](https://www.gzmaoxing.com/en/guides/best-fabric-for-squat-proof-leggings/)
+- [4-Way Stretch vs 2-Way Stretch Knit Fabric](https://www.gzmaoxing.com/en/guides/4-way-stretch-vs-2-way-stretch-fabric/)
+- [Multilingual Guides: Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
 
 ## License
 
