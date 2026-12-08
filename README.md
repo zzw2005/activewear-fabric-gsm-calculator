@@ -50,7 +50,9 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [Double-Face Interlock vs Single Jersey Knit](https://www.gzmaoxing.com/en/guides/interlock-vs-jersey-knit-leggings/)
 - [Best Fabric for Squat-Proof Yoga Leggings](https://www.gzmaoxing.com/en/guides/best-fabric-for-squat-proof-leggings/)
 - [4-Way Stretch vs 2-Way Stretch Knit Fabric](https://www.gzmaoxing.com/en/guides/4-way-stretch-vs-2-way-stretch-fabric/)
-- [Multilingual Guides: Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
+- [What Is GSM in Fabric? Complete Activewear Weight Guide](https://www.gzmaoxing.com/en/guides/what-is-gsm-in-fabric-complete-guide/)
+- [4-Point Fabric Inspection Score Calculator (ASTM D5430)](https://www.gzmaoxing.com/en/tools/fabric-4-point-inspection-calculator/)
+- [Multilingual Guides (60 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
 
 ## License
 
