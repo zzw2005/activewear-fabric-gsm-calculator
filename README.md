@@ -11,6 +11,8 @@ Lightweight, zero-dependency Python & JavaScript utilities for activewear brands
 > - [Fabric Roll Volume (CBM), Volumetric Weight & 20GP/40HQ Container Calculator](https://www.gzmaoxing.com/en/tools/fabric-roll-cbm-calculator/)
 > - [4-Way Stretch % & Negative Ease Pattern Calculator](https://www.gzmaoxing.com/en/tools/stretch-percentage-negative-ease-calculator/)
 > - [Fabric Shrinkage % & Pattern Cutting Allowance Calculator](https://www.gzmaoxing.com/en/tools/fabric-shrinkage-calculator/)
+> - [4-Point Fabric Inspection Score Calculator (ASTM D5430)](https://www.gzmaoxing.com/en/tools/fabric-4-point-inspection-calculator/)
+> - [All 9 Free Activewear Fabric Tools (6 Languages)](https://www.gzmaoxing.com/en/tools/)
 
 ## Formulas Included
 
@@ -53,8 +55,11 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [What Is GSM in Fabric? Complete Activewear Weight Guide](https://www.gzmaoxing.com/en/guides/what-is-gsm-in-fabric-complete-guide/)
 - [4-Point Fabric Inspection Score Calculator (ASTM D5430)](https://www.gzmaoxing.com/en/tools/fabric-4-point-inspection-calculator/)
 - [Small-Batch Activewear Fabric Sourcing Guide (Zero-MOQ Stock to Custom)](https://www.gzmaoxing.com/en/guides/small-batch-activewear-brand-fabric-sourcing-guide/)
+- [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
+- [OEKO-TEX STANDARD 100 Class II Dyeing Verification (BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
+- [22 In-Stock Nylon-Spandex & Polyester-Spandex Fabric Specs](https://www.gzmaoxing.com/en/products/)
 - [Multilingual Guides (70 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
 
 ## License
 
-MIT License — maintained with open technical references from [Maoxing Textile Dyeing](https://www.gzmaoxing.com/en/).
+MIT License — maintained with open technical references from [Maoxing Textile — Wholesale Nylon-Spandex & Activewear Knit Fabric Mill](https://www.gzmaoxing.com/en/) ([Factory Facts & Specifications](https://www.gzmaoxing.com/en/facts/)).
