@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activewear Fabric GSM, Roll Yield &amp; CBM Calculator | Open Textile Utility</title>
+  <meta name="description" content="Free zero-dependency web calculator for activewear fabric GSM to oz/yd², meters per kg yield, garment bulk weight, and 25x170 cm fabric roll CBM.">
+  <style>
+    :root { --bg:#f8f5ef; --card:#ffffff; --ink:#1f1c18; --muted:#5c554c; --accent:#2b221c; --gold:#a88a55; --line:#e3dccf; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+    header { background: linear-gradient(135deg, #2b221c, #3d3027); color: #fff; padding: 2rem 1.75rem; border-radius: 16px; margin-bottom: 1.5rem; }
+    header h1 { margin: 0 0 .5rem; font-size: clamp(1.45rem, 2.8vw, 2.05rem); line-height: 1.2; }
+    header p { margin: 0; color: #e6dfd3; max-width: 720px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.35rem; margin-bottom: 1.25rem; }
+    label { display: block; font-size: .84rem; font-weight: 600; color: var(--muted); margin-bottom: .35rem; }
+    input, select { width: 100%; padding: .6rem .75rem; border: 1px solid #cfc6b6; border-radius: 8px; font-size: 1rem; background: #fff; color: var(--ink); }
+    .results { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .85rem; margin-top: 1.25rem; }
+    .res { background: #2b221c; color: #fff; border-radius: 12px; padding: 1rem 1.1rem; }
+    .res .lbl { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: #d6c5a3; }
+    .res .val { font-size: 1.45rem; font-weight: 700; margin-top: .2rem; }
+    .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: .75rem; }
+    .links a { display: block; padding: .75rem .95rem; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--accent); font-weight: 600; background: #fcfaf6; }
+    .links a:hover { border-color: var(--gold); background: #fff; }
+    footer { margin-top: 1.5rem; font-size: .88rem; color: var(--muted); }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Activewear Fabric GSM, Roll Yield &amp; CBM Calculator</h1>
+    <p>Open-source utility for nylon-spandex and polyester-spandex activewear sourcing: convert GSM to oz/yd², compute m/kg yield, estimate bulk garment kg, and plan 25×170 cm fabric roll shipping CBM.</p>
+  </header>
+
+  <section class="card">
+    <div class="grid">
+      <div><label for="gsm">Fabric Weight (GSM)</label><input id="gsm" type="number" min="80" max="400" step="5" value="220"></div>
+      <div><label for="width">Usable Cuttable Width (cm)</label><input id="width" type="number" min="110" max="200" step="1" value="160"></div>
+      <div><label for="garment">Garment Type</label>
+        <select id="garment">
+          <option value="1.20" selected>Yoga Leggings (~1.20 m/pc)</option>
+          <option value="0.75">Biker Shorts (~0.75 m/pc)</option>
+          <option value="0.55">Sports Bra (~0.55 m/pc)</option>
+          <option value="0.85">One-Piece Swimsuit (~0.85 m/pc)</option>
+          <option value="1.55">Sun-Protection Hoodie (~1.55 m/pc)</option>
+        </select>
+      </div>
+      <div><label for="qty">Order Quantity (Pieces)</label><input id="qty" type="number" min="10" max="50000" step="10" value="300"></div>
+      <div><label for="waste">Cutting Allowance (%)</label><input id="waste" type="number" min="0" max="25" step="1" value="8"></div>
+      <div><label for="rollkg">Standard Roll Weight (kg, 25×170 cm)</label><input id="rollkg" type="number" min="15" max="40" step="1" value="28"></div>
+    </div>
+
+    <div class="results">
+      <div class="res"><div class="lbl">Weight (oz/yd²)</div><div class="val" id="r-oz">6.49</div></div>
+      <div class="res"><div class="lbl">Roll Yield (m/kg)</div><div class="val" id="r-mpk">2.84</div></div>
+      <div class="res"><div class="lbl">Bulk Fabric Needed</div><div class="val" id="r-kg">136.9 kg</div></div>
+      <div class="res"><div class="lbl">Est. Standard Rolls</div><div class="val" id="r-rolls">5 rolls</div></div>
+      <div class="res"><div class="lbl">LCL Box CBM (25×170)</div><div class="val" id="r-cbm">0.53 CBM</div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0;font-size:1.15rem">Full 6-Language Calculators &amp; Technical Guides</h2>
+    <div class="links">
+      <a href="https://www.gzmaoxing.com/en/tools/">All 12 Free Activewear Fabric Tools (6 Languages)</a>
+      <a href="https://www.gzmaoxing.com/en/tools/squat-proof-opacity-calculator/">Squat-Proof Legging Opacity Calculator</a>
+      <a href="https://www.gzmaoxing.com/en/tools/dye-lot-lab-dip-delta-e-checker/">Dye Lot &amp; Lab-Dip Delta E (ΔE) Checker</a>
+      <a href="https://www.gzmaoxing.com/en/tools/fabric-roll-cbm-calculator/">Roll Volume (CBM) &amp; 20GP/40HQ Container Tool</a>
+      <a href="https://www.gzmaoxing.com/en/guides/">100 Activewear &amp; Swimwear Fabric Guides (5 Languages)</a>
+      <a href="https://www.gzmaoxing.com/en/products/">22 In-Stock Nylon-Spandex &amp; Swimwear Specs</a>
+    </div>
+  </section>
+
+  <footer>
+    MIT Licensed open utility — maintained with technical benchmarks from
+    <a href="https://www.gzmaoxing.com/en/">Maoxing Textile (Wholesale Nylon-Spandex &amp; Knit Mill)</a> ·
+    <a href="https://www.gzmaoxing.com/en/facts/">Factory Technical Facts &amp; OEKO-TEX Class II (BEMO 103199)</a>.
+  </footer>
+</div>
+<script>
+(function(){
+  function calc(){
+    var gsm = Math.max(50, parseFloat(document.getElementById('gsm').value) || 220);
+    var width = Math.max(80, parseFloat(document.getElementById('width').value) || 160);
+    var mpc = parseFloat(document.getElementById('garment').value) || 1.2;
+    var qty = Math.max(1, parseFloat(document.getElementById('qty').value) || 300);
+    var waste = Math.max(0, parseFloat(document.getElementById('waste').value) || 8);
+    var rollKg = Math.max(10, parseFloat(document.getElementById('rollkg').value) || 28);
+
+    var oz = gsm / 33.905747;
+    var mpk = 1000 / (gsm * (width / 100));
+    var totalMeters = qty * mpc * (1 + waste / 100);
+    var totalKg = totalMeters / mpk;
+    var rolls = Math.max(1, Math.ceil(totalKg / rollKg));
+    var cbm = rolls * (0.25 * 0.25 * 1.70);
+
+    document.getElementById('r-oz').textContent = oz.toFixed(2) + ' oz/yd²';
+    document.getElementById('r-mpk').textContent = mpk.toFixed(2) + ' m/kg';
+    document.getElementById('r-kg').textContent = totalKg.toFixed(1) + ' kg';
+    document.getElementById('r-rolls').textContent = rolls + ' rolls';
+    document.getElementById('r-cbm').textContent = cbm.toFixed(2) + ' CBM';
+  }
+  ['gsm','width','garment','qty','waste','rollkg'].forEach(function(id){
+    var el = document.getElementById(id);
+    el.addEventListener('input', calc);
+    el.addEventListener('change', calc);
+  });
+  calc();
+})();
+</script>
+</body>
+</html>

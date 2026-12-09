@@ -2,6 +2,8 @@
 
 Lightweight, zero-dependency Python & JavaScript utilities for activewear brands, pattern makers, and textile buyers working with four-way stretch nylon-spandex and polyester-spandex weft-knit fabrics.
 
+> **Interactive Web Page (`index.html`, GitHub Pages-ready):** [https://zzw2005.github.io/activewear-fabric-gsm-calculator/](https://zzw2005.github.io/activewear-fabric-gsm-calculator/)
+>
 > **Live Interactive Web Calculators (No Signup Required):**
 > - [GSM to oz/yd² & Fabric Meters per Kg Converter](https://www.gzmaoxing.com/en/tools/gsm-to-oz-converter/)
 > - [Activewear Garment Fabric Consumption & Roll Weight Calculator](https://www.gzmaoxing.com/en/tools/fabric-consumption-calculator/)
