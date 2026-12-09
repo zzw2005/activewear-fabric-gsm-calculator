@@ -14,7 +14,8 @@ Lightweight, zero-dependency Python & JavaScript utilities for activewear brands
 > - [4-Point Fabric Inspection Score Calculator (ASTM D5430)](https://www.gzmaoxing.com/en/tools/fabric-4-point-inspection-calculator/)
 > - [DTF & Sublimation Heat Press Settings Calculator for Nylon-Spandex](https://www.gzmaoxing.com/en/tools/heat-press-sublimation-calculator/)
 > - [Squat-Proof Legging Opacity & Shade Sheer-Risk Calculator](https://www.gzmaoxing.com/en/tools/squat-proof-opacity-calculator/)
-> - [All 11 Free Activewear Fabric Tools (6 Languages)](https://www.gzmaoxing.com/en/tools/)
+> - [Dye Lot, Lab-Dip & Delta E (ΔE) Commercial Shade Checker](https://www.gzmaoxing.com/en/tools/dye-lot-lab-dip-delta-e-checker/)
+> - [All 12 Free Activewear Fabric Tools (6 Languages)](https://www.gzmaoxing.com/en/tools/)
 
 ## Formulas Included
 
@@ -57,6 +58,9 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [Nylon-Spandex Activewear Fabric GSM Guide by Garment Type](https://www.gzmaoxing.com/en/guides/nylon-spandex-activewear-fabric-gsm-by-garment/)
 - [Activewear Fabric Lab Test Checklist for Brands](https://www.gzmaoxing.com/en/guides/activewear-fabric-lab-test-requirements-brands/)
 - [Free-Cut (Raw-Edge) Activewear Fabric Guide](https://www.gzmaoxing.com/en/guides/free-cut-raw-edge-activewear-fabric-guide/)
+- [Fabric Head-End vs Bulk Shade-Off in Activewear Dyeing](https://www.gzmaoxing.com/en/guides/head-end-vs-bulk-shade-off-fabric-dyeing/)
+- [How to Approve a Fabric Lab-Dip Under D65 & TL84 Lightboxes](https://www.gzmaoxing.com/en/guides/how-to-approve-fabric-lab-dip-d65-tl84-lightbox/)
+- [In-Stock Zero-MOQ Fabric vs Custom 150 kg/Color Dyeing](https://www.gzmaoxing.com/en/guides/in-stock-activewear-fabric-vs-custom-knitting-moq/)
 - [4-Way Stretch vs 2-Way Stretch Knit Fabric](https://www.gzmaoxing.com/en/guides/4-way-stretch-vs-2-way-stretch-fabric/)
 - [What Is GSM in Fabric? Complete Activewear Weight Guide](https://www.gzmaoxing.com/en/guides/what-is-gsm-in-fabric-complete-guide/)
 - [4-Point Fabric Inspection Score Calculator (ASTM D5430)](https://www.gzmaoxing.com/en/tools/fabric-4-point-inspection-calculator/)
@@ -64,7 +68,7 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
 - [OEKO-TEX STANDARD 100 Class II Dyeing Verification (BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
 - [22 In-Stock Nylon-Spandex & Polyester-Spandex Fabric Specs](https://www.gzmaoxing.com/en/products/)
-- [Multilingual Guides (90 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
+- [Multilingual Guides (100 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
 
 ## License
 
