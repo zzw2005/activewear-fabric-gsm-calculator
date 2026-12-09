@@ -13,7 +13,8 @@ Lightweight, zero-dependency Python & JavaScript utilities for activewear brands
 > - [Fabric Shrinkage % & Pattern Cutting Allowance Calculator](https://www.gzmaoxing.com/en/tools/fabric-shrinkage-calculator/)
 > - [4-Point Fabric Inspection Score Calculator (ASTM D5430)](https://www.gzmaoxing.com/en/tools/fabric-4-point-inspection-calculator/)
 > - [DTF & Sublimation Heat Press Settings Calculator for Nylon-Spandex](https://www.gzmaoxing.com/en/tools/heat-press-sublimation-calculator/)
-> - [All 10 Free Activewear Fabric Tools (6 Languages)](https://www.gzmaoxing.com/en/tools/)
+> - [Squat-Proof Legging Opacity & Shade Sheer-Risk Calculator](https://www.gzmaoxing.com/en/tools/squat-proof-opacity-calculator/)
+> - [All 11 Free Activewear Fabric Tools (6 Languages)](https://www.gzmaoxing.com/en/tools/)
 
 ## Formulas Included
 
@@ -52,6 +53,10 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [220 GSM vs 250 GSM vs 280 GSM Leggings Fabric](https://www.gzmaoxing.com/en/guides/220-gsm-vs-250-gsm-leggings-fabric/)
 - [Double-Face Interlock vs Single Jersey Knit](https://www.gzmaoxing.com/en/guides/interlock-vs-jersey-knit-leggings/)
 - [Best Fabric for Squat-Proof Yoga Leggings](https://www.gzmaoxing.com/en/guides/best-fabric-for-squat-proof-leggings/)
+- [Best Colors to Prevent Sheerness in Leggings (Shade & GSM Guide)](https://www.gzmaoxing.com/en/guides/best-colors-to-prevent-sheerness-in-leggings/)
+- [Nylon-Spandex Activewear Fabric GSM Guide by Garment Type](https://www.gzmaoxing.com/en/guides/nylon-spandex-activewear-fabric-gsm-by-garment/)
+- [Activewear Fabric Lab Test Checklist for Brands](https://www.gzmaoxing.com/en/guides/activewear-fabric-lab-test-requirements-brands/)
+- [Free-Cut (Raw-Edge) Activewear Fabric Guide](https://www.gzmaoxing.com/en/guides/free-cut-raw-edge-activewear-fabric-guide/)
 - [4-Way Stretch vs 2-Way Stretch Knit Fabric](https://www.gzmaoxing.com/en/guides/4-way-stretch-vs-2-way-stretch-fabric/)
 - [What Is GSM in Fabric? Complete Activewear Weight Guide](https://www.gzmaoxing.com/en/guides/what-is-gsm-in-fabric-complete-guide/)
 - [4-Point Fabric Inspection Score Calculator (ASTM D5430)](https://www.gzmaoxing.com/en/tools/fabric-4-point-inspection-calculator/)
@@ -59,7 +64,7 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
 - [OEKO-TEX STANDARD 100 Class II Dyeing Verification (BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
 - [22 In-Stock Nylon-Spandex & Polyester-Spandex Fabric Specs](https://www.gzmaoxing.com/en/products/)
-- [Multilingual Guides (80 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
+- [Multilingual Guides (90 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
 
 ## License
 
