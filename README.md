@@ -18,7 +18,8 @@ Lightweight, zero-dependency Python & JavaScript utilities for activewear brands
 > - [Squat-Proof Legging Opacity & Shade Sheer-Risk Calculator](https://www.gzmaoxing.com/en/tools/squat-proof-opacity-calculator/)
 > - [Dye Lot, Lab-Dip & Delta E (ΔE) Commercial Shade Checker](https://www.gzmaoxing.com/en/tools/dye-lot-lab-dip-delta-e-checker/)
 > - [Swimwear, Chlorine-Resistance & UPF 50+ Fabric Selector](https://www.gzmaoxing.com/en/tools/swimwear-chlorine-uv-fabric-selector/)
-> - [All 13 Free Activewear & Swimwear Fabric Tools (6 Languages)](https://www.gzmaoxing.com/en/tools/)
+> - [Garments-Per-Roll & Marker Yield Calculator for Activewear](https://www.gzmaoxing.com/en/tools/marker-yield-size-run-calculator/)
+> - [All 14 Free Activewear & Swimwear Fabric Tools (6 Languages)](https://www.gzmaoxing.com/en/tools/)
 
 ## Formulas Included
 
@@ -67,6 +68,11 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [Chlorine-Resistant Swimwear Fabric Guide (Pool vs Resort)](https://www.gzmaoxing.com/en/guides/chlorine-resistant-swimwear-fabric-guide/)
 - [Rash Guard UPF 50+ Fabric & GSM Selection Guide](https://www.gzmaoxing.com/en/guides/rash-guard-upf-50-fabric-gsm-guide/)
 - [7-Step Activewear Fabric Swatch Evaluation Checklist](https://www.gzmaoxing.com/en/guides/activewear-fabric-swatch-card-evaluation-checklist/)
+- [How Many Leggings Per Roll of Fabric? Yield & Marker Efficiency Guide](https://www.gzmaoxing.com/en/guides/how-many-leggings-per-roll-of-fabric/)
+- [Ice Silk & Cool-Touch Nylon-Spandex: Q-Max Value Guide](https://www.gzmaoxing.com/en/guides/cold-touch-ice-silk-qmax-fabric-guide/)
+- [Peached vs Brushed vs Matte Interlock Leggings Guide](https://www.gzmaoxing.com/en/guides/peached-vs-brushed-vs-matte-nylon-spandex/)
+- [Summer vs Winter Activewear Fabric GSM Guide (140–300 GSM)](https://www.gzmaoxing.com/en/guides/activewear-fabric-gsm-for-summer-vs-winter/)
+- [Custom Activewear Knit & Dyeing Timeline (150 kg/Color MOQ)](https://www.gzmaoxing.com/en/guides/custom-knit-fabric-development-timeline-150kg/)
 - [Activewear Pilling & Martindale Test Guide (ISO 12945-2)](https://www.gzmaoxing.com/en/guides/activewear-fabric-pilling-martindale-test-guide/)
 - [4-Way Stretch vs 2-Way Stretch Knit Fabric](https://www.gzmaoxing.com/en/guides/4-way-stretch-vs-2-way-stretch-fabric/)
 - [What Is GSM in Fabric? Complete Activewear Weight Guide](https://www.gzmaoxing.com/en/guides/what-is-gsm-in-fabric-complete-guide/)
@@ -75,7 +81,7 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
 - [OEKO-TEX STANDARD 100 Class II Dyeing Verification (BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
 - [22 In-Stock Nylon-Spandex & Polyester-Spandex Fabric Specs](https://www.gzmaoxing.com/en/products/)
-- [Multilingual Guides (110 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
+- [Multilingual Guides (120 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
 
 ## License
 
