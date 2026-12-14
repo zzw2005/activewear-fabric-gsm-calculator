@@ -21,7 +21,8 @@ Lightweight, zero-dependency Python & JavaScript utilities for activewear brands
 > - [Garments-Per-Roll & Marker Yield Calculator for Activewear](https://www.gzmaoxing.com/en/tools/marker-yield-size-run-calculator/)
 > - [Activewear Compression Level & Elastane Recovery Selector](https://www.gzmaoxing.com/en/tools/compression-level-gsm-selector/)
 > - [Fabric GSM Tolerance (±5%) & Roll Weight QC Checker](https://www.gzmaoxing.com/en/tools/fabric-gsm-tolerance-roll-weight-checker/)
-> - [All 16 Free Activewear & Swimwear Fabric Tools (6 Languages)](https://www.gzmaoxing.com/en/tools/)
+> - [Stretch Fabric Needle, Thread & Stitch Selector](https://www.gzmaoxing.com/en/tools/stretch-fabric-needle-stitch-selector/)
+> - [All 17 Free Activewear & Swimwear Fabric Tools (6 Languages)](https://www.gzmaoxing.com/en/tools/)
 
 ## Formulas Included
 
@@ -84,6 +85,10 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [Preventing Nylon-Spandex Color Migration & Dye Bleeding](https://www.gzmaoxing.com/en/guides/nylon-spandex-color-migration-bleeding-prevention/)
 - [Activewear Fabric Tech Pack Spec Sheet Template for Mills](https://www.gzmaoxing.com/en/guides/custom-activewear-fabric-tech-pack-specification-template/)
 - [Export Fabric Roll Packing & Moisture Protection Standard](https://www.gzmaoxing.com/en/guides/fabric-roll-core-packing-export-moisture-protection/)
+- [24-Hour Cutting-Room Stretch Fabric Relaxation SOP](https://www.gzmaoxing.com/en/guides/sportswear-fabric-cutting-room-relaxation-24-hours/)
+- [High-Rise Waistband Elastic Recovery & Anti-Roll Guide](https://www.gzmaoxing.com/en/guides/activewear-waistband-elastic-recovery-fabric-guide/)
+- [Bulk Activewear Fabric Pre-Shipment QC Checklist](https://www.gzmaoxing.com/en/guides/custom-activewear-fabric-bulk-qc-pre-shipment-inspection/)
+- [Swimwear PBT Polyester vs. Nylon-Spandex Pool Life](https://www.gzmaoxing.com/en/guides/swimwear-pbt-polyester-vs-nylon-spandex-pool-life/)
 - [CNAS L10694 Third-Party ISO Lab Test Reports Hub (6601# / 6603# / 6604#)](https://www.gzmaoxing.com/en/lab-reports/)
 - [Activewear Pilling & Martindale Test Guide (ISO 12945-2)](https://www.gzmaoxing.com/en/guides/activewear-fabric-pilling-martindale-test-guide/)
 - [4-Way Stretch vs 2-Way Stretch Knit Fabric](https://www.gzmaoxing.com/en/guides/4-way-stretch-vs-2-way-stretch-fabric/)
@@ -93,7 +98,7 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
 - [OEKO-TEX STANDARD 100 Class II Dyeing Verification (BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
 - [22 In-Stock Nylon-Spandex & Polyester-Spandex Fabric Specs](https://www.gzmaoxing.com/en/products/)
-- [Multilingual Guides (140 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
+- [Multilingual Guides (150 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
 
 ## License
 
