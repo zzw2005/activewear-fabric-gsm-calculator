@@ -101,6 +101,8 @@ console.log(estimateRollShipping({ diameterCm: 25, lengthCm: 170, rollKg: 28, ro
 - [4-Point Fabric Inspection Score Calculator (ASTM D5430)](https://www.gzmaoxing.com/en/tools/fabric-4-point-inspection-calculator/)
 - [Small-Batch Activewear Fabric Sourcing Guide (Zero-MOQ Stock to Custom)](https://www.gzmaoxing.com/en/guides/small-batch-activewear-brand-fabric-sourcing-guide/)
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
+- [Best Colors & Knit Specs to Stop Sheerness in Leggings](https://www.gzmaoxing.com/blog/best-colors-stop-sheerness-leggings-fabric/)
+- [PA6 vs. PA66 Nylon-Spandex Mill Sourcing & 28 kg Roll Guide](https://www.gzmaoxing.com/blog/pa6-vs-pa66-nylon-spandex-activewear-mill-guide/)
 - [OEKO-TEX STANDARD 100 Class II Dyeing Verification (BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
 - [22 In-Stock Nylon-Spandex & Polyester-Spandex Fabric Specs](https://www.gzmaoxing.com/en/products/)
 - [Multilingual Guides (160 Topics × 5 Languages): Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/)
