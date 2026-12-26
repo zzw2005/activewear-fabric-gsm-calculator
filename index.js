@@ -1,10 +1,20 @@
 "use strict";
 
 /**
- * Activewear Fabric GSM, Roll Yield & Consumption Calculator
- * Live interactive tools: https://www.gzmaoxing.com/en/tools/
+ * Activewear Knit & 4-Way Stretch Woven Fabric GSM, Roll Yield & Consumption Calculator
+ * Aligned with the 41-style stocked catalog (23 circular knits + 18 stretch wovens NS312-NS329)
+ * from Maoxing Textile & Dyeing.
+ *
+ * Live interactive tools (18 tools x 6 languages):
+ * - EN: https://www.gzmaoxing.com/en/tools/
+ * - ZH: https://www.gzmaoxing.com/fabric-tools/
+ * - ES: https://www.gzmaoxing.com/es/tools/
+ * - DE: https://www.gzmaoxing.com/de/tools/
+ * - FR: https://www.gzmaoxing.com/fr/tools/
+ * - PT: https://www.gzmaoxing.com/pt/tools/
  */
 const GARMENT_BASE_METERS = {
+  // Circular-knit activewear & swimwear presets (typical width 160-170 cm)
   leggings: 1.20,
   biker_shorts: 0.75,
   sports_bra: 0.55,
@@ -13,6 +23,12 @@ const GARMENT_BASE_METERS = {
   sun_hoodie: 1.55,
   rash_guard: 1.45,
   active_tee: 0.95,
+  // 4-way stretch woven outerwear & trousers presets (NS312-NS329, typical width 150-154 cm)
+  hiking_pants: 1.35,
+  commuter_trousers: 1.40,
+  cargo_pants: 1.55,
+  windbreaker: 1.65,
+  softshell_jacket: 1.75,
 };
 
 function gsmToOz(gsm) {
